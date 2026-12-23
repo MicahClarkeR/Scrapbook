@@ -28,7 +28,7 @@ namespace Scrapbook.UI.Selection.Properties.Controls.Interaction
                 OnClick += property.OnClick;
         }
 
-        public void Build(PropertyGrid grid, int row = 0)
+        public void Build(IPropertyGrid grid, int row = 0)
         {
             Control = new Button()
             {

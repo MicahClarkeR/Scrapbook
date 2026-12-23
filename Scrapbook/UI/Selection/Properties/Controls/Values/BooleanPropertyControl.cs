@@ -18,7 +18,7 @@ namespace Scrapbook.UI.Properties.Controls.Values
             _value = value;
         }
 
-        public override void Build(PropertyGrid grid, int row = 0)
+        public override void Build(IPropertyGrid grid, int row = 0)
         {
             var checkbox = new CheckBox()
             {
