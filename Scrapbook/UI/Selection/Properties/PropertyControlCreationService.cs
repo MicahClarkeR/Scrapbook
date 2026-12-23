@@ -3,6 +3,7 @@ using Scrapbook.Core.Properties.Interaction;
 using Scrapbook.Core.Properties.Values;
 using Scrapbook.UI.Properties.Controls;
 using Scrapbook.UI.Properties.Controls.Values;
+using Scrapbook.UI.Selection.Properties.Controls;
 using Scrapbook.UI.Selection.Properties.Controls.Interaction;
 using System;
 using System.Collections.Generic;
@@ -47,6 +48,8 @@ namespace Scrapbook.UI.Properties
                 return new ButtonPropertyControl(buttonProperty);
             else if (value is IntValue intValue)
                 return new IntPropertyControl(label, intValue);
+            else if (value is GroupValue groupValue)
+                return new GroupPropertyControl(label, groupValue);
 
             return null;
         }
