@@ -73,7 +73,7 @@ namespace Scrapbook.UI.Selection.Properties
                 AddRow(labelledElementRow.Label, labelledElementRow.Element);
         }
 
-        public void AddSubGrid(IGridRow[] gridRows)
+        public PropertySubGrid AddSubGrid(IGridRow[] gridRows)
         {
             PropertySubGrid propertyGrid = new PropertySubGrid(_splitter, _splitterColumn);
             propertyGrid.Initalise();
@@ -84,6 +84,8 @@ namespace Scrapbook.UI.Selection.Properties
             }
 
             AddRow(propertyGrid.Border);
+
+            return propertyGrid;
         }
 
         public void Clear() => _properties.Clear();

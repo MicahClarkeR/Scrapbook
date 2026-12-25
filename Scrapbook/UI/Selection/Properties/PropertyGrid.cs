@@ -19,7 +19,7 @@ namespace Scrapbook.UI.Selection.Properties
         public void AddRow(UIElement content);
         public void AddRow(string label, UIElement element);
         public void AddRow(Label label, UIElement element);
-        public void AddSubGrid(IGridRow[] gridRows);
+        public PropertySubGrid AddSubGrid(IGridRow[] gridRows);
         public void Clear();
     }
 
@@ -114,7 +114,7 @@ namespace Scrapbook.UI.Selection.Properties
             OnRowAdded?.Invoke(this, new PropertyRowAddedEventArgs(RowIndex));
         }
 
-        public void AddSubGrid(IGridRow[] gridRows)
+        public PropertySubGrid AddSubGrid(IGridRow[] gridRows)
         {
             var splitter = GetSplitter();
             var column = GetSplitterColumn();
@@ -138,6 +138,8 @@ namespace Scrapbook.UI.Selection.Properties
 
             Grid.SetColumn(gridBorder, 0);
             Grid.SetColumnSpan(gridBorder, 3);
+
+            return propertyGrid;
         }
 
         public void Clear()
