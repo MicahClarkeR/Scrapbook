@@ -20,7 +20,7 @@ namespace Scrapbook.UI.Handles
         public Vector2 Distance => new Vector2((float)(CurrentPosition.X - (_previousPosition?.X ?? CurrentPosition.X)), (float)(CurrentPosition.Y - (_previousPosition?.Y ?? CurrentPosition.Y)));
         public Vector2 CursorDistance => new Vector2((float)(_cursorPosition.X - (_previousCursorPosition?.X ?? _cursorPosition.X)), (float)(_cursorPosition.Y - (_previousCursorPosition?.Y ?? _cursorPosition.Y)));
         public Vector2 TotalDistance => new Vector2((float)(CurrentPosition.X - StartPosition.X), (float)(CurrentPosition.Y - StartPosition.Y));
-        public Vector2 TotalCursorDistance => new Vector2((float)(_cursorPosition.X - _startCursorPosition.X), (float)(_cursorPosition.Y - _startCursorPosition.Y));
+        public Vector2 TotalCursorDistance => CalculateTotalCursorDistance();
         public Point CurrentPosition { get; private set; } = new Point();
 
         public readonly Point StartPosition;
@@ -113,6 +113,14 @@ namespace Scrapbook.UI.Handles
                 Moved?.Invoke(this, new HandleMovedEventArgs(CursorDistance));
                 _previousCursorPosition = _cursorPosition;
             }
+        }
+
+        private Vector2 CalculateTotalCursorDistance()
+        {
+            Vector2 relativeDistance = new ((float) (_relativeCursorEndPositon.X - _relativeCursorStartPositon.X), (float) (_relativeCursorEndPositon.Y - _relativeCursorStartPositon.Y));
+            Vector2 totalDistance = new Vector2(Distance.X + relativeDistance.X, Distance.Y + relativeDistance.Y);
+
+            return Distance;
         }
     }
 }
