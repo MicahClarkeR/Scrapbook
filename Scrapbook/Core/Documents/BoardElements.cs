@@ -1,4 +1,5 @@
-﻿using Scrapbook.Core.Elements;
+﻿using Scrapbook.Core.Comparisons;
+using Scrapbook.Core.Elements;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -44,11 +45,44 @@ namespace Scrapbook.Core.Documents
         public List<T> GetAll<T>() where T : BoardElement
         {
             Type type = typeof(T);
+            List<T> founds = new List<T>();
 
-            if (!_elements.ContainsKey(type))
-                return [];
+            foreach (Type key in _elements.Keys)
+            {
+                bool keyIsType = key == type;
+                bool keySubOfType = key.IsSubclassOf(type);
+                bool typeSubOfKey = type.IsSubclassOf(key);
 
-            return [.. _elements[type].Values.Cast<T>()];
+                if (keyIsType || keySubOfType || typeSubOfKey)
+                {
+                    T[] toAdds = [.. _elements[key].Values.Cast<T>()];
+                    founds.AddRange(toAdds);
+                }
+
+            }
+
+            return founds;
+        }
+
+        /// <summary>
+        /// Gets all Board Elements of the given type.
+        /// </summary>
+        /// <typeparam name="T"></typeparam>
+        /// <returns>All found Board Elements of the given type.</returns>
+        public List<T> GetAllInOrder<T>() where T : VisualElement
+        {
+            List<T> founds = GetAll<T>();
+
+            founds.Sort((a, b) => a.ZIndex - b.ZIndex);
+
+            return founds;
+        }
+
+        public T? GetByZIndex<T>(int zIndex) where T : BoardElement
+        {
+
+
+            return null;
         }
 
         /// <summary>
@@ -101,8 +135,8 @@ namespace Scrapbook.Core.Documents
                 container[id] = element;
             else
                 container.Add(id, element);
-            _listCache = null;
 
+            _listCache = null;
         }
 
         /// <summary>
@@ -196,6 +230,9 @@ namespace Scrapbook.Core.Documents
                     elements.Add(child);
                 }
             }
+
+            /*IComparer<BoardElement> depthComparer = new ZIndexElementComparer();
+            elements = [.. elements.Order(depthComparer)];*/
 
             _listCache = elements;
             return elements;
