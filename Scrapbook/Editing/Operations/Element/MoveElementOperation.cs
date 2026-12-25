@@ -43,8 +43,8 @@ namespace Scrapbook.Editing.Operations.Element
 
             Point newValue = MathHelper.Add(element.Position, Distance);
 
-            newValue.X = Math.Max(0, newValue.X);
-            newValue.Y = Math.Max(0, newValue.Y);
+            newValue.X = Math.Round(Math.Max(0, newValue.X));
+            newValue.Y = Math.Round(Math.Max(0, newValue.Y));
 
             element.Position = newValue;
         }
