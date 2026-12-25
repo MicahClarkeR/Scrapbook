@@ -1,5 +1,6 @@
 ﻿using Scrapbook.UI.Properties.Events;
 using Scrapbook.UI.Selection.Properties;
+using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -7,14 +8,10 @@ using System.Windows.Controls;
 
 namespace Scrapbook.UI.Properties.Controls.Values
 {
-    public interface IPropertyControl
-    {
-        public void Build(IPropertyGrid grid, int row = 0);
-    }
 
-    public abstract class PropertyControl : Control, IPropertyControl
+    public abstract class PropertyControl : Control, ISelectionProperties
     {
-        public abstract void Build(IPropertyGrid grid, int row = 0);
+        public abstract void BuildProperties(IPropertyGrid grid, int row = 0);
         public event EventHandler<PropertyControlValueChangeEventArgs>? PropertyChanged;
 
         protected void RaisePropertyChanged(PropertyControlValueChangeEventArgs e) => PropertyChanged?.Invoke(this, e);

@@ -1,6 +1,7 @@
 ﻿using Scrapbook.Core.Properties.Values;
 using Scrapbook.UI.Controls;
 using Scrapbook.UI.Selection.Properties;
+using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using Scrapbook.UI.Selection.Properties.GridRows;
 using Scrapbook.UI.Utilities;
 using System;
@@ -11,7 +12,7 @@ using System.Windows.Media;
 
 namespace Scrapbook.UI.Properties.Controls.Values
 {
-    public sealed class SizePropertyControl : PropertyControl, IPropertyControl
+    public sealed class SizePropertyControl : PropertyControl, ISelectionProperties
     {
         public readonly string Label;
         public readonly SizeValue Value;
@@ -25,7 +26,7 @@ namespace Scrapbook.UI.Properties.Controls.Values
             Value = value;
         }
 
-        public override void Build(IPropertyGrid grid, int row = 0)
+        public override void BuildProperties(IPropertyGrid grid, int row = 0)
         {
             grid.AddSubGrid
             (

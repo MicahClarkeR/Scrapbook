@@ -2,6 +2,7 @@
 using Scrapbook.Core.Properties.Values;
 using Scrapbook.UI.Properties;
 using Scrapbook.UI.Properties.Controls.Values;
+using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using Scrapbook.UI.Selection.Properties.GridRows;
 using Scrapbook.UI.Utilities;
 using System;
@@ -25,7 +26,7 @@ namespace Scrapbook.UI.Selection.Properties.Controls
 
         public int AddProperty(string label, IProperty value) => _values.AddOrUpdate(label, value);
 
-        public override void Build(IPropertyGrid grid, int row = 0)
+        public override void BuildProperties(IPropertyGrid grid, int row = 0)
         {
             List<IGridRow> rows = new List<IGridRow>();
             string[] keys = [.. _values.Value.Keys];
@@ -42,11 +43,11 @@ namespace Scrapbook.UI.Selection.Properties.Controls
             foreach (string key in keys)
             {
                 IProperty found = _values.Value[key];
-                IPropertyControl? created = PropertyControlCreationService.GetControl(found, key);
+                ISelectionProperties? created = PropertyControlCreationService.GetControl(found, key);
 
                 if (created != null)
                 {
-                    created.Build(subGrid, row);
+                    created.BuildProperties(subGrid, row);
                 }
             }
 

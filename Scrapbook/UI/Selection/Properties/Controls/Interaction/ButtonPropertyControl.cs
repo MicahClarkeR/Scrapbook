@@ -1,8 +1,8 @@
 ﻿using Scrapbook.Core.Properties.Interaction;
 using Scrapbook.Core.Properties.Values;
-using Scrapbook.UI.Properties.Controls.Values;
 using Scrapbook.UI.Selection.Events;
 using Scrapbook.UI.Selection.Properties.Controls.Interaction.Args;
+using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -10,7 +10,7 @@ using System.Windows.Controls;
 
 namespace Scrapbook.UI.Selection.Properties.Controls.Interaction
 {
-    internal class ButtonPropertyControl :  IInteractableProperty<ButtonClickArgs>, IPropertyControl
+    internal class ButtonPropertyControl :  IInteractableProperty<ButtonClickArgs>, ISelectionProperties
     {
         public event EventHandler<ButtonClickArgs>? OnClick;
 
@@ -28,7 +28,7 @@ namespace Scrapbook.UI.Selection.Properties.Controls.Interaction
                 OnClick += property.OnClick;
         }
 
-        public void Build(IPropertyGrid grid, int row = 0)
+        public void BuildProperties(IPropertyGrid grid, int row = 0)
         {
             Control = new Button()
             {

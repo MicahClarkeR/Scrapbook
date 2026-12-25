@@ -5,6 +5,7 @@ using Scrapbook.UI.Properties.Controls;
 using Scrapbook.UI.Properties.Controls.Values;
 using Scrapbook.UI.Selection.Properties.Controls;
 using Scrapbook.UI.Selection.Properties.Controls.Interaction;
+using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -13,7 +14,7 @@ namespace Scrapbook.UI.Properties
 {
     public static class PropertyControlCreationService
     {
-        public static IPropertyControl? GetControl<T>(T value, string label = "Label") where T : IProperty
+        public static ISelectionProperties? GetControl<T>(T value, string label = "Label") where T : IProperty
         {
             var control = PropertyControlLookUp(label, value);
 
@@ -32,7 +33,7 @@ namespace Scrapbook.UI.Properties
             return control;
         }
 
-        private static IPropertyControl? PropertyControlLookUp(string label, IProperty value)
+        private static ISelectionProperties? PropertyControlLookUp(string label, IProperty value)
         {
             if (value is StringValue stringValue)
                 return new StringPropertyControl(label, stringValue);

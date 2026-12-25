@@ -1,5 +1,6 @@
 ﻿using Scrapbook.Core.Properties.Values;
 using Scrapbook.UI.Selection.Properties;
+using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -7,7 +8,7 @@ using System.Windows.Controls;
 
 namespace Scrapbook.UI.Properties.Controls.Values
 {
-    public sealed class BooleanPropertyControl : PropertyControl, IPropertyControl
+    public sealed class BooleanPropertyControl : PropertyControl, ISelectionProperties
     {
         private readonly string _label;
         private readonly BooleanValue _value;
@@ -18,7 +19,7 @@ namespace Scrapbook.UI.Properties.Controls.Values
             _value = value;
         }
 
-        public override void Build(IPropertyGrid grid, int row = 0)
+        public override void BuildProperties(IPropertyGrid grid, int row = 0)
         {
             var checkbox = new CheckBox()
             {
