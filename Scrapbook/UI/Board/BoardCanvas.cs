@@ -1,13 +1,17 @@
 ﻿using Scrapbook.Core.Configuration;
 using Scrapbook.Core.Elements;
 using Scrapbook.Core.Geometry;
+using Scrapbook.Core.Geometry.Utilities;
+using Scrapbook.Core.Mathematics;
 using Scrapbook.Core.Properties;
+using Scrapbook.Core.Properties.Interaction;
 using Scrapbook.Core.Properties.Values;
 using Scrapbook.Editing;
 using Scrapbook.Editing.Services;
 using Scrapbook.Helper;
 using Scrapbook.UI.Handles;
 using Scrapbook.UI.Selection;
+using Scrapbook.UI.Selection.Events;
 using Scrapbook.UI.Utilities;
 using System;
 using System.Collections.Generic;
@@ -63,7 +67,33 @@ namespace Scrapbook.UI.Board
                 Height = size.Height;
             }));
 
+            GroupValue group = new GroupValue();
+            GroupValue layoutGroup = new GroupValue();
+            GroupValue marginGroup = new GroupValue();
+            
+            layoutGroup.AddOrUpdate("X",       new IntValue        ((int) Session.Document.Canvas.AutoSortDimensions.X,    (s, e) => Session.Document.Canvas.AutoSortDimensions.X = (uint) ((IntValue) e.NewValue).Value));
+            layoutGroup.AddOrUpdate("Y",       new IntValue        ((int) Session.Document.Canvas.AutoSortDimensions.Y,    (s, e) => Session.Document.Canvas.AutoSortDimensions.Y = (uint) ((IntValue) e.NewValue).Value));
+            marginGroup.AddOrUpdate("X",       new IntValue        ((int) Session.Document.Canvas.AutoSortMargin.X,        (s, e) => Session.Document.Canvas.AutoSortMargin.X = (uint) ((IntValue) e.NewValue).Value));
+            marginGroup.AddOrUpdate("Y",       new IntValue        ((int) Session.Document.Canvas.AutoSortMargin.Y,        (s, e) => Session.Document.Canvas.AutoSortMargin.Y = (uint) ((IntValue) e.NewValue).Value));
+            
+            group.AddOrUpdate("Auto Layout",        new ButtonProperty  ("Auto Layout",                                         (s, e) => AutoLayout()));
+            group.AddOrUpdate("Layout Dimension",   layoutGroup);
+            group.AddOrUpdate("Margin",             marginGroup);
+            
+            dict.Add("Auto Layout Configuration",   group);
+
             return dict;
+        }
+
+        public void AutoLayout()
+        {
+            List<SizedElement> elements = Session.Document.Elements.GetAllInOrder<SizedElement>();
+            TypeVector<uint, uint> dimensions = Session.Document.Canvas.AutoSortDimensions;
+            TypeVector<uint, uint> margin = Session.Document.Canvas.AutoSortMargin;
+            CanvasDefinition.SortDirection direction = Session.Document.Canvas.GetAutoSortDirection();
+            uint count = MathHelper.Maximum(dimensions.X, dimensions.Y);
+
+            PositionSorter.Sort(count, direction, margin.X, margin.Y, [.. elements]);
         }
 
         protected override void OnMouseMove(MouseEventArgs e)
@@ -85,7 +115,7 @@ namespace Scrapbook.UI.Board
 
                 _move = new MoveHandle(this, source);
                 _move.Moved += HandleMoved;
-                _move.MoveFinished += HandleMoveFinished;
+                _move.MoveFinished += async(s, e) => await HandleMoveFinished(s, e);
             }
             if (e.MiddleButton == MouseButtonState.Pressed)
             {
@@ -127,7 +157,7 @@ namespace Scrapbook.UI.Board
             boardElement.VisualPosition = position;
         }
 
-        private void HandleMoveFinished(object? sender, Handles.Events.HandleFinishedMovingEventArgs e)
+        private async Task HandleMoveFinished(object? sender, Handles.Events.HandleFinishedMovingEventArgs e)
         {
             if (_move == null)
                 return;
@@ -137,7 +167,7 @@ namespace Scrapbook.UI.Board
                 if (element.DataContext is not BoardElement boardElement)
                     return;
 
-                Session.Editor.Elements.MoveElementAsync(_move.TotalCursorDistance, boardElement.Id).Wait();
+                await Session.Editor.Elements.MoveElementAsync(_move.TotalCursorDistance, boardElement.Id);
             }
 
             _move.Moved -= HandleMoved;

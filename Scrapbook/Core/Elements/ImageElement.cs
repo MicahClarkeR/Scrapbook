@@ -84,6 +84,13 @@ namespace Scrapbook.Core.Elements
                     })
                 },
                 {
+                    "Layer",
+                    new IntValue(ZIndex, async (s, e) =>
+                    {
+                        ZIndex = ((IntValue) e.NewValue).Value;
+                    })
+                },
+                {
                     "Maintain Aspect Ratio",
                     new BooleanValue(MaintainAspectRatio, async (s, e) =>
                     {
