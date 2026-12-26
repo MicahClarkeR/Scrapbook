@@ -9,7 +9,7 @@ namespace Scrapbook.UI.Board.Operations.Elements
     {
         public override bool Execute(BoardEditorSession session, ElementsBoardOperationModel model)
         {
-            foreach(var element in model.Elements)
+            foreach (var element in model.Elements)
             {
                 Point position = element.DisplayPosition;
                 FrameworkElement? uiElement = element.GetElement();

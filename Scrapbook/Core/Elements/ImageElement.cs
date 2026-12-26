@@ -13,7 +13,6 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
-using System.Xml.Linq;
 
 namespace Scrapbook.Core.Elements
 {
@@ -49,7 +48,7 @@ namespace Scrapbook.Core.Elements
         /// Image Control that will be displayed on the Board Canvas.
         /// </summary>
         private Image? _image;
-        
+
         public ImageElement(ImageData data)
         {
             Data = data;
@@ -123,7 +122,7 @@ namespace Scrapbook.Core.Elements
         /// <returns>Task for completion.</returns>
         public async Task ResetSizeAsync(BoardEditorService service, ButtonClickArgs args)
         {
-            Size = new Size2D((float) ImageSize.Width, (float) ImageSize.Height);
+            Size = new Size2D((float)ImageSize.Width, (float)ImageSize.Height);
             await service.Elements.SetElementSizeAsync(Size, Id);
         }
 

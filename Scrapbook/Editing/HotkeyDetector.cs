@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using System.Windows.Input;
+﻿using System.Windows.Input;
 
 namespace Scrapbook.Editing
 {
@@ -51,7 +48,7 @@ namespace Scrapbook.Editing
             }
 
             if (toRemove != null)
-                _registeredHotkeys.Remove((HotkeyInfo) toRemove);
+                _registeredHotkeys.Remove((HotkeyInfo)toRemove);
 
             return toRemove != null;
         }
@@ -61,7 +58,7 @@ namespace Scrapbook.Editing
             if (!Enabled)
                 return;
 
-            foreach(HotkeyInfo info in _registeredHotkeys)
+            foreach (HotkeyInfo info in _registeredHotkeys)
             {
                 Key key = e.Key;
                 ModifierKeys modifiers = Keyboard.Modifiers;

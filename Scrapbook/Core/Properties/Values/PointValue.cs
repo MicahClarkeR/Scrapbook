@@ -1,8 +1,4 @@
-﻿using Scrapbook.Core.Geometry;
-using Scrapbook.UI.Selection.Events;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Scrapbook.UI.Selection.Events;
 using System.Windows;
 using System.Xml.Serialization;
 

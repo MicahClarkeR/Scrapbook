@@ -1,21 +1,13 @@
 ﻿using Scrapbook.Core.Documents;
-using Scrapbook.Core.Elements;
 using Scrapbook.Core.Properties;
 using Scrapbook.Core.Properties.Interfaces;
-using Scrapbook.Core.Properties.Values;
 using Scrapbook.Editing;
 using Scrapbook.Editing.Selection;
 using Scrapbook.Editing.Services;
-using Scrapbook.Helper;
-using Scrapbook.UI.Attributes;
 using Scrapbook.UI.Properties;
 using Scrapbook.UI.Selection.Properties;
 using Scrapbook.UI.WPF;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows.Controls;
-using System.Xml.Linq;
 
 namespace Scrapbook.UI.Selection
 {
@@ -68,8 +60,8 @@ namespace Scrapbook.UI.Selection
             _owner.Loaded += OwnerLoaded;
             _owner.Unloaded += OwnerUnloaded;
         }
-        
-        
+
+
         private void OwnerLoaded(object sender, System.Windows.RoutedEventArgs e)
         {
             // Setup callbacks for the Editor and Selection.
@@ -127,7 +119,7 @@ namespace Scrapbook.UI.Selection
             PropertyDictionary properties = element.GetProperties(Editor) ?? [];
 
             int row = 0;
-            foreach(var (label, property) in properties)
+            foreach (var (label, property) in properties)
             {
                 if (property is not IProperty value)
                     continue;

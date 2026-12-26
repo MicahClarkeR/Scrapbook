@@ -1,7 +1,4 @@
 ﻿using Scrapbook.UI.Controls;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 
@@ -9,7 +6,7 @@ namespace Scrapbook.UI.Selection.Properties.GridRows
 {
     public interface IGridRow
     {
-        
+
     }
 
     public abstract class GridRow : IGridRow

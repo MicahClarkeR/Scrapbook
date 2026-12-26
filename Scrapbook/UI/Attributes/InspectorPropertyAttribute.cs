@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.UI.Attributes
+﻿namespace Scrapbook.UI.Attributes
 {
     public enum PropertyGroup
     {

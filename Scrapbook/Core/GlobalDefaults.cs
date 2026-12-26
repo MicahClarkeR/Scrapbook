@@ -1,9 +1,4 @@
-﻿using Scrapbook.Core.Geometry;
-using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Core
+﻿namespace Scrapbook.Core
 {
     public static class GlobalDefaults
     {

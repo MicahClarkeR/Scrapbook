@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Editing.Selection.Events
+﻿namespace Scrapbook.Editing.Selection.Events
 {
     public enum SelectionEvent
     {

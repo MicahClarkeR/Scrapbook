@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Core.Assets
+﻿namespace Scrapbook.Core.Assets
 {
     /// <summary>
     /// Base class for call Board Assets.
@@ -13,7 +9,7 @@ namespace Scrapbook.Core.Assets
         /// Guid of this asset.
         /// </summary>
         public Guid Id { get; init; } = Guid.NewGuid();
-        
+
         /// <summary>
         /// Filename for the asset.
         /// </summary>

@@ -5,10 +5,6 @@ using Scrapbook.Core.Elements.Data;
 using Scrapbook.Core.Geometry;
 using Scrapbook.Editing.Events;
 using Scrapbook.Editing.Operations.Interfaces;
-using System;
-using System.Collections.Generic;
-using System.Reflection.Metadata;
-using System.Text;
 using System.Windows;
 
 namespace Scrapbook.Editing.Operations.Element.Images
@@ -39,8 +35,8 @@ namespace Scrapbook.Editing.Operations.Element.Images
         {
             if (ElementId != null)
             {
-                BoardEditorSession.Instance.Editor.RemoveElement((Guid) ElementId);
-                document.Elements.Remove((Guid) ElementId);
+                BoardEditorSession.Instance.Editor.RemoveElement((Guid)ElementId);
+                document.Elements.Remove((Guid)ElementId);
             }
 
             document.Assets.Trash(AssetId);

@@ -1,7 +1,4 @@
 ﻿using Scrapbook.Rendering.Abstractions;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Rendering
 {

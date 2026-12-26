@@ -1,9 +1,6 @@
 ﻿using Scrapbook.Core.Properties.Values;
 using Scrapbook.UI.Selection.Interfaces;
 using Scrapbook.UI.Utilities;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 

@@ -11,7 +11,7 @@ namespace Scrapbook.Persistence
         /// Current file data.
         /// </summary>
         public byte[] Data { get; set; } = new byte[0];
-        
+
         /// <summary>
         /// Filename.
         /// </summary>

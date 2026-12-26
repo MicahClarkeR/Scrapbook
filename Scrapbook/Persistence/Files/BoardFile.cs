@@ -1,12 +1,7 @@
 ﻿using Scrapbook.Core.Assets.Types;
 using Scrapbook.Core.Documents;
-using Scrapbook.Core.Elements;
 using Scrapbook.Core.Geometry;
 using Scrapbook.Helper;
-using System;
-using System.Collections.Generic;
-using System.Reflection.Metadata;
-using System.Text;
 
 namespace Scrapbook.Persistence.Files
 {

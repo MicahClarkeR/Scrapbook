@@ -1,7 +1,4 @@
 ﻿using Scrapbook.Core.Geometry;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Core.Elements.Data
 {

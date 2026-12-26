@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Numerics;
-using System.Text;
-
-namespace Scrapbook.Core.Configuration.Values
+﻿namespace Scrapbook.Core.Configuration.Values
 {
     /// <summary>
     /// Stores a <c>double</c> value within its set minimum and maximum range.
@@ -14,7 +9,7 @@ namespace Scrapbook.Core.Configuration.Values
         /// Minimum possible value of the current value.
         /// </summary>
         public readonly double Min;
-        
+
         /// <summary>
         /// Maximum possible value of the current value.
         /// </summary>

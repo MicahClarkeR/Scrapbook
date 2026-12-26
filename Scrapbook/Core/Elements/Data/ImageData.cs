@@ -1,7 +1,4 @@
 ﻿using Scrapbook.Core.Geometry;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows;
 
 namespace Scrapbook.Core.Elements.Data
@@ -22,7 +19,7 @@ namespace Scrapbook.Core.Elements.Data
         /// Size of the image on the canvas.
         /// </summary>
         public Size ImageSize { get; set; } = new Size(0, 0);
-        
+
         /// <summary>
         /// Crop of the image on the canvas.
         /// </summary>

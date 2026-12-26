@@ -1,7 +1,4 @@
 ﻿using Scrapbook.UI.Selection.Events;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Core.Properties.Values
 {

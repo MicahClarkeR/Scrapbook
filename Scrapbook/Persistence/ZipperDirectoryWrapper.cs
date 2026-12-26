@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Persistence
+﻿namespace Scrapbook.Persistence
 {
     /// <summary>
     /// Wrapper designed to make interacting with an underlying Directory easier.

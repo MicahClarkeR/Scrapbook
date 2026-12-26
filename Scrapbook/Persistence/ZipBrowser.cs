@@ -1,6 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.IO;
+﻿using System.IO;
 using System.IO.Compression;
 
 namespace Scrapbook.Persistence
@@ -23,7 +21,7 @@ namespace Scrapbook.Persistence
             using FileStream stream = new FileStream(FilePath, FileMode.Open);
             using ZipArchive archive = new ZipArchive(stream);
 
-            foreach(var entry in archive.Entries)
+            foreach (var entry in archive.Entries)
             {
                 string path = entry.FullName;
                 string[] directories = [.. path.Split('\\').SkipLast(1)];

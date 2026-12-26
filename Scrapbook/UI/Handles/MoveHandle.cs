@@ -1,5 +1,4 @@
 ﻿using Scrapbook.Helper;
-using Scrapbook.UI.Board;
 using Scrapbook.UI.Handles.Events;
 using Scrapbook.UI.Utilities;
 using System.Numerics;
@@ -67,8 +66,8 @@ namespace Scrapbook.UI.Handles
             _relativeCursorEndPositon = Mouse.GetPosition(_rectangle);
             Vector2 totalDistance = TotalDistance;
 
-            totalDistance.X -= (float) (_relativeCursorEndPositon.X - _relativeCursorStartPositon.X);
-            totalDistance.Y -= (float) (_relativeCursorEndPositon.Y - _relativeCursorStartPositon.Y);
+            totalDistance.X -= (float)(_relativeCursorEndPositon.X - _relativeCursorStartPositon.X);
+            totalDistance.Y -= (float)(_relativeCursorEndPositon.Y - _relativeCursorStartPositon.Y);
 
             MoveFinished?.Invoke(this, new HandleFinishedMovingEventArgs(TotalDistance));
 
@@ -117,7 +116,7 @@ namespace Scrapbook.UI.Handles
 
         private Vector2 CalculateTotalCursorDistance()
         {
-            Vector2 relativeDistance = new ((float) (_relativeCursorEndPositon.X - _relativeCursorStartPositon.X), (float) (_relativeCursorEndPositon.Y - _relativeCursorStartPositon.Y));
+            Vector2 relativeDistance = new((float)(_relativeCursorEndPositon.X - _relativeCursorStartPositon.X), (float)(_relativeCursorEndPositon.Y - _relativeCursorStartPositon.Y));
             Vector2 totalDistance = new Vector2(Distance.X + relativeDistance.X, Distance.Y + relativeDistance.Y);
 
             return Distance;

@@ -1,9 +1,5 @@
-﻿using Scrapbook.Core.Documents;
-using Scrapbook.Core.Properties;
+﻿using Scrapbook.Core.Properties;
 using Scrapbook.Editing.Services;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.UI.Selection
 {

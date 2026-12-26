@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Core.Elements.Data
+﻿namespace Scrapbook.Core.Elements.Data
 {
     public class TextData : SizedElementData
     {

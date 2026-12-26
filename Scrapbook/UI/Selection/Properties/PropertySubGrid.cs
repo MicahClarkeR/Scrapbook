@@ -1,9 +1,6 @@
 ﻿using Scrapbook.UI.Selection.Interfaces;
 using Scrapbook.UI.Selection.Properties.Events;
 using Scrapbook.UI.Selection.Properties.GridRows;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
@@ -46,7 +43,7 @@ namespace Scrapbook.UI.Selection.Properties
                 HorizontalAlignment = HorizontalAlignment.Stretch,
                 VerticalAlignment = VerticalAlignment.Stretch,
                 Padding = new Thickness(2),
-                Child = (UIElement) _properties,
+                Child = (UIElement)_properties,
                 Margin = new Thickness(5, 0, 0, 5)
             };
 

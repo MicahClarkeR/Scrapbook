@@ -2,12 +2,6 @@
 using Scrapbook.Core.Elements;
 using Scrapbook.Core.Elements.Data;
 using Scrapbook.Persistence.Files;
-using System;
-using System.Collections;
-using System.Collections.Generic;
-using System.Text;
-using System.Windows.Markup;
-using static Scrapbook.Persistence.Files.ImagesMetadataFile;
 
 namespace Scrapbook.Persistence.DirectoryWrappers
 {

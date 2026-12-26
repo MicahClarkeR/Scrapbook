@@ -1,10 +1,6 @@
 ﻿using Scrapbook.Core.Properties.Interfaces;
-using Scrapbook.Core.Properties.Values;
-using System;
 using System.Collections;
-using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
-using System.Text;
 
 namespace Scrapbook.Core.Properties
 {
@@ -27,7 +23,7 @@ namespace Scrapbook.Core.Properties
         public void Clear() => _properties.Clear();
         public bool Remove(KeyValuePair<string, IProperty> item) => Remove(item.Key);
 
-        
+
         #region Inherited
         public void Add(KeyValuePair<string, IProperty> item) => Add(item.Key, item.Value);
         public bool Contains(KeyValuePair<string, IProperty> item) => ContainsKey(item.Key);

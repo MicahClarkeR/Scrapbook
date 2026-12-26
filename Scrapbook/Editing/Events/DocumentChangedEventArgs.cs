@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Editing.Events
+﻿namespace Scrapbook.Editing.Events
 {
     public enum DocumentChangeEvent
     {
@@ -29,7 +25,7 @@ namespace Scrapbook.Editing.Events
             if (elementId != null)
             {
                 Guid[] guids = new Guid[1];
-                guids[0] = (Guid) elementId;
+                guids[0] = (Guid)elementId;
 
                 ElementIds = guids;
             }

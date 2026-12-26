@@ -1,9 +1,5 @@
-﻿using Scrapbook.Core.Comparisons;
-using Scrapbook.Core.Elements;
-using System;
+﻿using Scrapbook.Core.Elements;
 using System.Collections;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Core.Documents
 {
@@ -96,7 +92,7 @@ namespace Scrapbook.Core.Documents
             BoardElement? element = Get(id);
 
             if (element != null)
-                return (T) element;
+                return (T)element;
 
             return null;
         }

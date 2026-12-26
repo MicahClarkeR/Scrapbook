@@ -1,5 +1,4 @@
 ﻿using Scrapbook.Core.Mathematics;
-using System.Numerics;
 using System.Xml.Serialization;
 
 namespace Scrapbook.Core.Geometry

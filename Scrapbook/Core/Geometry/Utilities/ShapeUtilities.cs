@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Numerics;
-using System.Text;
-using System.Windows;
+﻿using System.Numerics;
 
 namespace Scrapbook.Core.Geometry.Utilities
 {
@@ -19,7 +15,7 @@ namespace Scrapbook.Core.Geometry.Utilities
             Vector2[] points = other.Coordinates;
             bool? result = null;
 
-            foreach(Vector2 point in points)
+            foreach (Vector2 point in points)
             {
                 bool contains = rect.Contains(point);
                 if (contains)
@@ -34,7 +30,7 @@ namespace Scrapbook.Core.Geometry.Utilities
                     if (mode == ContainMode.Full && result == true)
                         result = false;
                 }
-                        
+
             }
 
             return result ?? false;

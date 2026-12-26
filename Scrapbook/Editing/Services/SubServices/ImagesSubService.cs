@@ -1,12 +1,5 @@
-﻿using Scrapbook.Core.Assets;
-using Scrapbook.Core.Documents;
-using Scrapbook.Editing.Events;
-using Scrapbook.Editing.History;
+﻿using Scrapbook.Editing.Events;
 using Scrapbook.Editing.Operations.Element;
-using Scrapbook.Editing.Selection;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Editing.Services.SubServices
 {

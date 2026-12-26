@@ -1,13 +1,9 @@
 ﻿using Scrapbook.Core.Documents;
 using Scrapbook.Core.Elements;
-using Scrapbook.Core.Geometry;
 using Scrapbook.Editing.Events;
 using Scrapbook.Editing.Operations.Interfaces;
 using Scrapbook.Helper;
-using System;
-using System.Collections.Generic;
 using System.Numerics;
-using System.Text;
 using System.Windows;
 
 namespace Scrapbook.Editing.Operations.Element
@@ -56,7 +52,7 @@ namespace Scrapbook.Editing.Operations.Element
             if (element == null || _oldValue == null)
                 return;
 
-            element.Position = (Point) _oldValue;
+            element.Position = (Point)_oldValue;
         }
 
         protected override DocumentChangeEventArgs GetChangeEventArgs() => new DocumentChangeEventArgs(EventType, Id);

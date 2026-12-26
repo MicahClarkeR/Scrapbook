@@ -1,8 +1,5 @@
 ﻿using Scrapbook.Core.Documents;
-using System;
-using System.Collections.Generic;
 using System.Numerics;
-using System.Text;
 
 namespace Scrapbook.Core.Geometry.Interfaces
 {

@@ -1,13 +1,8 @@
 ﻿using Scrapbook.Core.Elements.Data;
-using Scrapbook.Core.Geometry;
 using Scrapbook.Core.Properties;
-using Scrapbook.Core.Properties.Values;
 using Scrapbook.Editing;
 using Scrapbook.Editing.Services;
 using Scrapbook.UI.Board;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows;
 
 namespace Scrapbook.Core.Elements

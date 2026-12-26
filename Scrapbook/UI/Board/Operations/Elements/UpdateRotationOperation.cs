@@ -2,9 +2,6 @@
 using Scrapbook.Editing;
 using Scrapbook.Helper;
 using Scrapbook.UI.Board.Operations.Elements.Models;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows;
 using System.Windows.Media;
 

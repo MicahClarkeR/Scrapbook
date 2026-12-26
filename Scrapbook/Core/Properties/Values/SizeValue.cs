@@ -1,9 +1,5 @@
 ﻿using Scrapbook.Core.Geometry;
-using Scrapbook.UI.Properties;
 using Scrapbook.UI.Selection.Events;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Xml.Serialization;
 
 namespace Scrapbook.Core.Properties.Values

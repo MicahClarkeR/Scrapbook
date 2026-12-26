@@ -1,8 +1,4 @@
-﻿using Scrapbook.Core.Assets.Types;
-using Scrapbook.Core.Documents;
-using Scrapbook.Core.Elements;
-using Scrapbook.Core.Elements.Data;
-using Scrapbook.Core.Geometry;
+﻿using Scrapbook.Core.Documents;
 using Scrapbook.Editing.Events;
 using Scrapbook.Editing.Operations.Assets;
 using Scrapbook.Editing.Operations.Element.Images;
@@ -30,7 +26,7 @@ namespace Scrapbook.Editing.Operations.Element
         {
             await _importOperation.Execute(document);
             AssetId = _importOperation.AssetId ?? throw new Exception("No Asset selected during image import operation.");
-            
+
             _addOperation = new AddImageElementOperation(AssetId);
             await _addOperation.Execute(document);
 

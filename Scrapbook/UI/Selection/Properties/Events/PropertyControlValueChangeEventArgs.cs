@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.UI.Properties.Events
+﻿namespace Scrapbook.UI.Properties.Events
 {
     public class PropertyControlValueChangeEventArgs : EventArgs
     {

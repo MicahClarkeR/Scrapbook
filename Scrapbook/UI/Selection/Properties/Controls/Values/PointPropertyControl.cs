@@ -3,11 +3,7 @@ using Scrapbook.UI.Selection.Interfaces;
 using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using Scrapbook.UI.Selection.Properties.GridRows;
 using Scrapbook.UI.Utilities;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows.Controls;
-using System.Windows.Media;
 
 namespace Scrapbook.UI.Properties.Controls.Values
 {
@@ -67,7 +63,7 @@ namespace Scrapbook.UI.Properties.Controls.Values
             {
                 _xBox.Text = gotValue;
             }
-                
+
         }
 
         private void UpdateY()

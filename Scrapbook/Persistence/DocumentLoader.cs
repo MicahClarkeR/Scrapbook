@@ -1,19 +1,10 @@
 ﻿using Scrapbook.Core.Assets.Types;
-using Scrapbook.Core.Documents;
 using Scrapbook.Core.Elements;
 using Scrapbook.Core.Elements.Data;
 using Scrapbook.Editing;
 using Scrapbook.Editing.Services;
-using Scrapbook.Helper;
 using Scrapbook.Persistence.DirectoryWrappers;
 using Scrapbook.Persistence.Files;
-using Scrapbook.Persistence.SpecialDirectories;
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Text;
-using static Scrapbook.Persistence.Files.BoardFile;
-using static Scrapbook.Persistence.Files.ImagesMetadataFile;
 
 namespace Scrapbook.Persistence
 {

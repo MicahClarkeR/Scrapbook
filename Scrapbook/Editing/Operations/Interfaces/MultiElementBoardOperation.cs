@@ -1,8 +1,4 @@
-﻿using Scrapbook.Core.Documents;
-using Scrapbook.Editing.Events;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Scrapbook.Editing.Events;
 
 namespace Scrapbook.Editing.Operations.Interfaces
 {

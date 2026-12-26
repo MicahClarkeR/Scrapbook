@@ -1,11 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using System.Windows;
-using System.Windows.Controls;
+﻿using System.Windows;
 using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Xml.Linq;
 
 namespace Scrapbook.Helper
 {
@@ -44,7 +38,7 @@ namespace Scrapbook.Helper
             if (element.LayoutTransform is TransformGroup group)
                 return group;
 
-            return (TransformGroup) (element.LayoutTransform = new TransformGroup());
+            return (TransformGroup)(element.LayoutTransform = new TransformGroup());
         }
         public static TransformGroup? GetRenderTransformGroup(FrameworkElement element)
         {
@@ -59,7 +53,7 @@ namespace Scrapbook.Helper
 
         private static void AddTransform<T>(TransformGroup group, T transform) where T : Transform
         {
-            for(int i = 0;  i < group.Children.Count; i++)
+            for (int i = 0; i < group.Children.Count; i++)
             {
                 if (group.Children[i] is T found)
                 {
@@ -84,7 +78,7 @@ namespace Scrapbook.Helper
         public static bool AddRenderTransform<T>(FrameworkElement element, T transform) where T : Transform
         {
             TransformGroup? group = GetRenderTransformGroup(element);
-            
+
             if (group != null)
                 AddTransform<T>(group, transform);
 

@@ -1,7 +1,4 @@
 ﻿using Scrapbook.Core.Documents;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Editing.Events
 {

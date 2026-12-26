@@ -21,7 +21,7 @@ namespace Scrapbook.Core.Documents
         /// Unique document ID.
         /// </summary>
         public Guid Id { get; init; } = Guid.NewGuid();
-        
+
         /// <summary>
         /// Name of this docucment that will be used as filename.
         /// </summary>
@@ -64,7 +64,7 @@ namespace Scrapbook.Core.Documents
             double left = element.Position.X;
             double top = element.Position.Y;
 
-            return new Rect2D((float) left, (float) top, 0, 0);
+            return new Rect2D((float)left, (float)top, 0, 0);
         }
     }
 }

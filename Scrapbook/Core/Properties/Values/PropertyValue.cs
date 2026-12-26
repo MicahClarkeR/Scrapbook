@@ -1,9 +1,5 @@
 ﻿using Scrapbook.Core.Properties.Interfaces;
-using Scrapbook.UI.Properties;
 using Scrapbook.UI.Selection.Events;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Text.Json.Serialization;
 using System.Xml.Serialization;
 
@@ -47,7 +43,7 @@ namespace Scrapbook.Core.Properties.Values
         [JsonIgnore]
         public T Value
         {
-            get => (T) GetValue();
+            get => (T)GetValue();
             set => SetValue(value);
         }
 

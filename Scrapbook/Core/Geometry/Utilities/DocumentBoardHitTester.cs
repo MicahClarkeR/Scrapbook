@@ -1,10 +1,6 @@
 ﻿using Scrapbook.Core.Documents;
 using Scrapbook.Core.Geometry.Interfaces;
-using System;
-using System.Collections.Generic;
 using System.Numerics;
-using System.Text;
-using System.Windows;
 
 namespace Scrapbook.Core.Geometry.Utilities
 {
@@ -14,7 +10,7 @@ namespace Scrapbook.Core.Geometry.Utilities
         {
             Guid? found = null;
 
-            foreach(var element in document.Elements)
+            foreach (var element in document.Elements)
             {
                 Rect2D? rect = document.GetBounds(element.Id);
 
@@ -49,6 +45,6 @@ namespace Scrapbook.Core.Geometry.Utilities
             return result.AsReadOnly();
         }
 
-        
+
     }
 }

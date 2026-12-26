@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Core.Mathematics
+﻿namespace Scrapbook.Core.Mathematics
 {
     public abstract class TypeRecord
     {
@@ -37,7 +33,7 @@ namespace Scrapbook.Core.Mathematics
         public TypeVector(T1 x, T2 y)
         {
             X = x;
-            Y= y;
+            Y = y;
         }
     }
     public class TypeVector<T1, T2, T3>

@@ -1,6 +1,4 @@
-﻿using System.Windows.Ink;
-
-namespace Scrapbook.Core.Assets
+﻿namespace Scrapbook.Core.Assets
 {
     /// <summary>
     /// Class to contain all Board Assets being used in the application.
@@ -46,7 +44,7 @@ namespace Scrapbook.Core.Assets
         {
             List<T> list = new List<T>();
 
-            foreach(var item in _assets.Values)
+            foreach (var item in _assets.Values)
             {
                 if (item is T tItem)
                 {

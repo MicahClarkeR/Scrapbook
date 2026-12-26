@@ -1,12 +1,7 @@
-﻿using Scrapbook.Core.Elements;
-using Scrapbook.Editing;
+﻿using Scrapbook.Editing;
 using Scrapbook.UI.Board.Operations.Elements.Models;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows;
 using System.Windows.Controls;
-using System.Windows.Media;
 
 namespace Scrapbook.UI.Board.Operations.Elements
 {
@@ -14,7 +9,7 @@ namespace Scrapbook.UI.Board.Operations.Elements
     {
         public override bool Execute(BoardEditorSession session, ElementsBoardOperationModel model)
         {
-            foreach(var element in model.Elements)
+            foreach (var element in model.Elements)
             {
                 Point position = element.DisplayPosition;
                 FrameworkElement? uiElement = element.GetElement();

@@ -38,8 +38,8 @@ namespace Scrapbook.Core.Geometry
         }
         public Size2D(double width, double height)
         {
-            Width = (float) width;
-            Height = (float) height;
+            Width = (float)width;
+            Height = (float)height;
         }
         public Size2D()
         {

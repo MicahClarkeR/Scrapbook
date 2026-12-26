@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Persistence.Files
+﻿namespace Scrapbook.Persistence.Files
 {
     public interface IScrapFile
     {

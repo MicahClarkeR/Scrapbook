@@ -1,9 +1,5 @@
 ﻿using Scrapbook.Core.Elements;
-using System;
-using System.Collections.Generic;
 using System.Windows;
-using System.Text;
-using System.Numerics;
 using static Scrapbook.Core.Geometry.CanvasDefinition;
 
 namespace Scrapbook.Core.Geometry.Utilities
@@ -17,7 +13,7 @@ namespace Scrapbook.Core.Geometry.Utilities
             Point2D rowDimensions = new Point2D(0, 0);
             Size biggestSize = new Size(0, 0);
 
-            foreach(SizedElement element in elements)
+            foreach (SizedElement element in elements)
             {
                 Size2D size = element.Size;
 

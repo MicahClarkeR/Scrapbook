@@ -1,8 +1,4 @@
-﻿using Scrapbook.UI.Properties;
-using Scrapbook.UI.Selection.Events;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Scrapbook.UI.Selection.Events;
 
 namespace Scrapbook.Core.Properties.Values
 {

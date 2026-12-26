@@ -1,21 +1,11 @@
-﻿using Scrapbook.Core.Assets.Importers;
-using Scrapbook.Core.Assets.Types;
+﻿using Scrapbook.Core.Assets.Types;
 using Scrapbook.Core.Documents;
 using Scrapbook.Core.Elements;
 using Scrapbook.Core.Elements.Data;
 using Scrapbook.Core.Geometry;
 using Scrapbook.Editing.Events;
 using Scrapbook.Editing.Operations.Interfaces;
-using System;
-using System.Collections.Generic;
-using System.Drawing;
-using System.Drawing.Imaging;
 using System.IO;
-using System.Reflection.Metadata;
-using System.Security.Policy;
-using System.Text;
-using System.Windows;
-using System.Windows.Controls;
 using System.Windows.Media.Imaging;
 
 namespace Scrapbook.Editing.Operations.Element.Clipboard
@@ -75,7 +65,7 @@ namespace Scrapbook.Editing.Operations.Element.Clipboard
                     _imageData = new ImageData
                     {
                         Size = size,
-                        AssetId = (Guid) AssetId,
+                        AssetId = (Guid)AssetId,
                         ImageSize = new System.Windows.Size(size.Width, size.Height)
                     };
                     ImageElement imageElement = new ImageElement(_imageData);
@@ -96,12 +86,12 @@ namespace Scrapbook.Editing.Operations.Element.Clipboard
         public override Task Undo(BoardDocument document)
         {
             if (AssetId != null)
-                document.Assets.Trash((Guid) AssetId);
+                document.Assets.Trash((Guid)AssetId);
 
             if (ElementId != null)
             {
-                BoardEditorSession.Instance.Editor.RemoveElement((Guid) ElementId);
-                document.Elements.Remove((Guid) ElementId);
+                BoardEditorSession.Instance.Editor.RemoveElement((Guid)ElementId);
+                document.Elements.Remove((Guid)ElementId);
             }
 
             return Task.CompletedTask;
@@ -109,7 +99,7 @@ namespace Scrapbook.Editing.Operations.Element.Clipboard
 
         public override Task Redo(BoardDocument document)
         {
-            if (_imageData == null || AssetId == null || !document.Assets.Restore((Guid) AssetId))
+            if (_imageData == null || AssetId == null || !document.Assets.Restore((Guid)AssetId))
                 return Task.CompletedTask;
 
             ImageElement imageElement = new ImageElement(_imageData);
@@ -125,7 +115,7 @@ namespace Scrapbook.Editing.Operations.Element.Clipboard
             if (AssetId == null)
                 return;
 
-            document.Assets.Trash((Guid) AssetId);
+            document.Assets.Trash((Guid)AssetId);
         }
 
         protected override DocumentChangeEventArgs GetChangeEventArgs() => new DocumentChangeEventArgs(DocumentChangeEvent.ElementAdded, AssetId, ElementId);

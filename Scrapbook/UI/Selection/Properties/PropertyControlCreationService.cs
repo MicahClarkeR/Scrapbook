@@ -1,14 +1,10 @@
 ﻿using Scrapbook.Core.Properties.Interaction;
 using Scrapbook.Core.Properties.Interfaces;
 using Scrapbook.Core.Properties.Values;
-using Scrapbook.UI.Properties.Controls;
 using Scrapbook.UI.Properties.Controls.Values;
 using Scrapbook.UI.Selection.Properties.Controls;
 using Scrapbook.UI.Selection.Properties.Controls.Interaction;
 using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.UI.Properties
 {

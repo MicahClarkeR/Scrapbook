@@ -1,8 +1,4 @@
-﻿using Scrapbook.Core.Documents;
-using Scrapbook.Editing.Events;
-using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using Scrapbook.Editing.Events;
 
 namespace Scrapbook.Editing.Operations.Interfaces
 {
@@ -12,7 +8,7 @@ namespace Scrapbook.Editing.Operations.Interfaces
         public T NewValue { get; private set; }
         public T? OldValue { get; set; } = default;
 
-        public ValueReplacementOperation(T newValue, Guid id, DocumentChangeEvent eventType = DocumentChangeEvent.ElementChanged) : base(eventType) 
+        public ValueReplacementOperation(T newValue, Guid id, DocumentChangeEvent eventType = DocumentChangeEvent.ElementChanged) : base(eventType)
         {
             Id = id;
             NewValue = newValue;

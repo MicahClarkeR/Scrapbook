@@ -1,7 +1,4 @@
 ﻿using Scrapbook.UI.Selection.Events;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Core.Properties.Values
 {
@@ -12,6 +9,6 @@ namespace Scrapbook.Core.Properties.Values
         }
         public override string ToString() => Value.ToString();
         public static explicit operator int(IntValue x) => x.Value;
-        public static explicit operator IntValue(int x) => new IntValue(x); 
+        public static explicit operator IntValue(int x) => new IntValue(x);
     }
 }

@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Core.Elements.Data
+﻿namespace Scrapbook.Core.Elements.Data
 {
     /// <summary>
     /// Generic interface for all Element Data used, i.e. used for saving and loading in the applicaiton.

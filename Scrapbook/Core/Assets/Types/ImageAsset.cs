@@ -1,9 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Text;
-using System.Windows.Media.Imaging;
-using System.Xml.Serialization;
+﻿using System.Xml.Serialization;
 
 namespace Scrapbook.Core.Assets.Types
 {
@@ -24,7 +19,7 @@ namespace Scrapbook.Core.Assets.Types
         /// </summary>
         [XmlIgnore]
         public byte[] Content { get; set; } = [];
-        
+
         public override byte[] GetData()
         {
             return Content;

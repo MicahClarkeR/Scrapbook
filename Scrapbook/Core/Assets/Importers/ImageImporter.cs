@@ -1,13 +1,7 @@
-﻿using Scrapbook.Core.Assets.Importers.Exceptions;
-using Scrapbook.Core.Assets.Types;
-using Scrapbook.Core.Elements;
-using System;
-using System.Collections.Generic;
+﻿using Scrapbook.Core.Assets.Types;
 using System.IO;
-using System.Text;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
-using System.Windows.Media.Media3D;
 
 namespace Scrapbook.Core.Assets.Importers
 {

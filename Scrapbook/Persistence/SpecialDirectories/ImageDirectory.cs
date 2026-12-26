@@ -1,14 +1,7 @@
-﻿using Scrapbook.Core.Assets;
-using Scrapbook.Core.Assets.Types;
+﻿using Scrapbook.Core.Assets.Types;
 using Scrapbook.Core.Elements;
-using Scrapbook.Helper;
 using Scrapbook.Persistence.Files;
-using System;
-using System.Collections.Generic;
 using System.IO;
-using System.Reflection.Metadata.Ecma335;
-using System.Text;
-using System.Xml;
 using System.Xml.Serialization;
 
 namespace Scrapbook.Persistence.SpecialDirectories
@@ -30,7 +23,7 @@ namespace Scrapbook.Persistence.SpecialDirectories
 
         }
 
-        public  override void PrepareToSave()
+        public override void PrepareToSave()
         {
             _data.PrepareToSave();
 
@@ -66,7 +59,7 @@ namespace Scrapbook.Persistence.SpecialDirectories
 
                 StringWriter writer = new StringWriter();
                 XmlSerializer serializer = new XmlSerializer(typeof(ImageDirectoryData));
-                
+
                 serializer.Serialize(writer, this);
 
                 string xml = writer.ToString();

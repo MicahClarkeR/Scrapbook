@@ -1,15 +1,8 @@
-﻿using Scrapbook.Core.Documents;
-using Scrapbook.Core.Elements.Data;
-using Scrapbook.Core.Events;
-using Scrapbook.Core.Geometry;
+﻿using Scrapbook.Core.Elements.Data;
 using Scrapbook.Core.Properties;
 using Scrapbook.Editing.Services;
-using Scrapbook.Rendering.Abstractions;
-using Scrapbook.UI.Attributes;
 using Scrapbook.UI.Selection;
-using System.Windows;
 using System.Xml;
-using System.Xml.Linq;
 using System.Xml.Serialization;
 
 namespace Scrapbook.Core.Elements

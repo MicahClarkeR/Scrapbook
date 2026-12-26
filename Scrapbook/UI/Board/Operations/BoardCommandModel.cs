@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.UI.Board.Operations
+﻿namespace Scrapbook.UI.Board.Operations
 {
     public interface IBoardOperationModel
     {

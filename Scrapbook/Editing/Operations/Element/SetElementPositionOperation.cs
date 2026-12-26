@@ -1,11 +1,6 @@
 ﻿using Scrapbook.Core.Documents;
 using Scrapbook.Core.Elements;
-using Scrapbook.Core.Geometry;
 using Scrapbook.Editing.Operations.Interfaces;
-using System;
-using System.Collections.Generic;
-using System.Numerics;
-using System.Text;
 using System.Windows;
 
 namespace Scrapbook.Editing.Operations.Element

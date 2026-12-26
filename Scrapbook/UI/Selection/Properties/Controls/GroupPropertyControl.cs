@@ -5,11 +5,6 @@ using Scrapbook.UI.Properties.Controls.Values;
 using Scrapbook.UI.Selection.Interfaces;
 using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using Scrapbook.UI.Selection.Properties.GridRows;
-using Scrapbook.UI.Utilities;
-using System;
-using System.Collections.Generic;
-using System.Text;
-using System.Windows.Controls;
 
 namespace Scrapbook.UI.Selection.Properties.Controls
 {

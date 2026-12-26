@@ -3,9 +3,6 @@ using Scrapbook.Core.Events;
 using Scrapbook.Core.Geometry;
 using Scrapbook.Editing;
 using Scrapbook.UI.Board;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows;
 
 namespace Scrapbook.Core.Elements
@@ -40,7 +37,7 @@ namespace Scrapbook.Core.Elements
         /// </summary>
         public Point? VisualPosition
         {
-            get => (_usingVisualPosition) ? (Point) _visualPosition : null;
+            get => (_usingVisualPosition) ? (Point)_visualPosition : null;
             set
             {
                 _usingVisualPosition = value != null;
@@ -51,7 +48,7 @@ namespace Scrapbook.Core.Elements
         }
         private Point2D _visualPosition = new Point2D(0, 0);
         private bool _usingVisualPosition = false;
-        
+
         /// <summary>
         /// The current position that should be displayed on the Board Canvas, if <see cref="VisualPosition"/> is `null` then will use <see cref="Position"/>.
         /// </summary>
@@ -67,13 +64,13 @@ namespace Scrapbook.Core.Elements
         /// Z index of this Visual Element used for layering on the Board Canvas.
         /// </summary>
         public int ZIndex { get => VisualData.ZIndex; set => VisualData.ZIndex = value; }
-        
+
         /// <summary>
         /// Sets if this Visual Element should be displayed on the Board Canvas.
         /// </summary>
         public bool IsVisisble { get => VisualData.IsVisisble; set => VisualData.IsVisisble = value; }
 
-        private VisualElementData VisualData => (VisualElementData) GetData();
+        private VisualElementData VisualData => (VisualElementData)GetData();
 
         /// <inheritdoc />
         public override void Initialise()

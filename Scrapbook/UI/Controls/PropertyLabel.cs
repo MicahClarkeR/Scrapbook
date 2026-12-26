@@ -1,7 +1,4 @@
 ﻿using Scrapbook.Core;
-using System;
-using System.Collections.Generic;
-using System.Text;
 using System.Windows.Controls;
 
 namespace Scrapbook.UI.Controls

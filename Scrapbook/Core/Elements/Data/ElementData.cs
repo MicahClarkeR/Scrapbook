@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Core.Elements.Data
+﻿namespace Scrapbook.Core.Elements.Data
 {
     /// <summary>
     /// Abstract class for all undrlying Element Data that will be used for saving and loading, as well as containing all relevant properties for this. <br />

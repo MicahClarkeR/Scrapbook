@@ -61,7 +61,7 @@ namespace Scrapbook.UI.WPF
                     _previousMousePosition = currentPosition;
                 else if (_previousMousePosition != null)
                 {
-                    Vector distance = (Vector) (_previousMousePosition - currentPosition) * 1;
+                    Vector distance = (Vector)(_previousMousePosition - currentPosition) * 1;
 
                     _scroll.ScrollToHorizontalOffset(_scroll.HorizontalOffset + distance.X);
                     _scroll.ScrollToVerticalOffset(_scroll.VerticalOffset + distance.Y);
@@ -114,7 +114,7 @@ namespace Scrapbook.UI.WPF
 
         private void OnDocumentElementRemoved(object sender, DocumentChangeEventArgs e)
         {
-            foreach(Guid id in e.ElementIds)
+            foreach (Guid id in e.ElementIds)
             {
                 RemoveElement(id);
             }
@@ -127,7 +127,7 @@ namespace Scrapbook.UI.WPF
 
         private void OnDocumentElementAdded(object sender, Editing.Events.DocumentChangeEventArgs e)
         {
-            foreach(Guid id in e.ElementIds)
+            foreach (Guid id in e.ElementIds)
             {
                 AddElement(id);
             }

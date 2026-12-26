@@ -1,7 +1,4 @@
 ﻿using Scrapbook.Core.Geometry;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Core.Elements.Data
 {
@@ -14,7 +11,7 @@ namespace Scrapbook.Core.Elements.Data
         /// Current position of the Element.
         /// </summary>
         public Point2D Position { get; set; } = new Point2D(0, 0);
-        
+
         /// <summary>
         /// Rotation of this Element.
         /// </summary>

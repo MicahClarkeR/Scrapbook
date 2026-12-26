@@ -1,5 +1,4 @@
-﻿using Scrapbook.Core.Configuration;
-using Scrapbook.Core.Elements;
+﻿using Scrapbook.Core.Elements;
 using Scrapbook.Core.Geometry;
 using Scrapbook.Core.Geometry.Utilities;
 using Scrapbook.Core.Mathematics;
@@ -11,17 +10,10 @@ using Scrapbook.Editing.Services;
 using Scrapbook.Helper;
 using Scrapbook.UI.Handles;
 using Scrapbook.UI.Selection;
-using Scrapbook.UI.Selection.Events;
 using Scrapbook.UI.Utilities;
-using System;
-using System.Collections.Generic;
-using System.Numerics;
-using System.Text;
 using System.Windows;
 using System.Windows.Controls;
-using System.Windows.Controls.Primitives;
 using System.Windows.Input;
-using System.Xml.Linq;
 
 namespace Scrapbook.UI.Board
 {
@@ -61,7 +53,7 @@ namespace Scrapbook.UI.Board
 
             dict.Add("Canvas", new SizeValue(Session.Document.Canvas.ToSize(), (s, e) =>
             {
-                var size = (Size2D) e.NewValue;
+                var size = (Size2D)e.NewValue;
 
                 Width = size.Width;
                 Height = size.Height;
@@ -70,17 +62,17 @@ namespace Scrapbook.UI.Board
             GroupValue group = new GroupValue();
             GroupValue layoutGroup = new GroupValue();
             GroupValue marginGroup = new GroupValue();
-            
-            layoutGroup.AddOrUpdate("X",       new IntValue        ((int) Session.Document.Canvas.AutoSortDimensions.X,    (s, e) => Session.Document.Canvas.AutoSortDimensions.X = (uint) ((IntValue) e.NewValue).Value));
-            layoutGroup.AddOrUpdate("Y",       new IntValue        ((int) Session.Document.Canvas.AutoSortDimensions.Y,    (s, e) => Session.Document.Canvas.AutoSortDimensions.Y = (uint) ((IntValue) e.NewValue).Value));
-            marginGroup.AddOrUpdate("X",       new IntValue        ((int) Session.Document.Canvas.AutoSortMargin.X,        (s, e) => Session.Document.Canvas.AutoSortMargin.X = (uint) ((IntValue) e.NewValue).Value));
-            marginGroup.AddOrUpdate("Y",       new IntValue        ((int) Session.Document.Canvas.AutoSortMargin.Y,        (s, e) => Session.Document.Canvas.AutoSortMargin.Y = (uint) ((IntValue) e.NewValue).Value));
-            
-            group.AddOrUpdate("Auto Layout",        new ButtonProperty  ("Auto Layout",                                         (s, e) => AutoLayout()));
-            group.AddOrUpdate("Layout Dimension",   layoutGroup);
-            group.AddOrUpdate("Margin",             marginGroup);
-            
-            dict.Add("Auto Layout Configuration",   group);
+
+            layoutGroup.AddOrUpdate("X", new IntValue((int)Session.Document.Canvas.AutoSortDimensions.X, (s, e) => Session.Document.Canvas.AutoSortDimensions.X = (uint)((IntValue)e.NewValue).Value));
+            layoutGroup.AddOrUpdate("Y", new IntValue((int)Session.Document.Canvas.AutoSortDimensions.Y, (s, e) => Session.Document.Canvas.AutoSortDimensions.Y = (uint)((IntValue)e.NewValue).Value));
+            marginGroup.AddOrUpdate("X", new IntValue((int)Session.Document.Canvas.AutoSortMargin.X, (s, e) => Session.Document.Canvas.AutoSortMargin.X = (uint)((IntValue)e.NewValue).Value));
+            marginGroup.AddOrUpdate("Y", new IntValue((int)Session.Document.Canvas.AutoSortMargin.Y, (s, e) => Session.Document.Canvas.AutoSortMargin.Y = (uint)((IntValue)e.NewValue).Value));
+
+            group.AddOrUpdate("Auto Layout", new ButtonProperty("Auto Layout", (s, e) => AutoLayout()));
+            group.AddOrUpdate("Layout Dimension", layoutGroup);
+            group.AddOrUpdate("Margin", marginGroup);
+
+            dict.Add("Auto Layout Configuration", group);
 
             return dict;
         }
@@ -115,7 +107,7 @@ namespace Scrapbook.UI.Board
 
                 _move = new MoveHandle(this, source);
                 _move.Moved += HandleMoved;
-                _move.MoveFinished += async(s, e) => await HandleMoveFinished(s, e);
+                _move.MoveFinished += async (s, e) => await HandleMoveFinished(s, e);
             }
             if (e.MiddleButton == MouseButtonState.Pressed)
             {

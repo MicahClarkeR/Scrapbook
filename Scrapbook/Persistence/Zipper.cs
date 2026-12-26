@@ -1,10 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.IO;
+﻿using System.IO;
 using System.IO.Compression;
 using System.Reflection;
-using System.Text.Unicode;
-using System.Xml.Linq;
 
 namespace Scrapbook.Persistence
 {
@@ -44,14 +40,14 @@ namespace Scrapbook.Persistence
                 if (parameters.Length == 0 && name == null)
                 {
                     object created = constructor.Invoke(null);
-                    T directory = (T) created;
+                    T directory = (T)created;
 
                     return directory;
                 }
                 else if (parameters.Length == 1)
                 {
                     object created = constructor.Invoke([name]);
-                    T directory = (T) created;
+                    T directory = (T)created;
 
                     return directory;
                 }

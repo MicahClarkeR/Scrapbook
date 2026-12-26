@@ -1,10 +1,6 @@
 ﻿using Scrapbook.Core.Documents;
 using Scrapbook.Core.Elements;
-using Scrapbook.Core.Geometry;
 using Scrapbook.Editing.Operations.Interfaces;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Editing.Operations.Element
 {
@@ -38,7 +34,7 @@ namespace Scrapbook.Editing.Operations.Element
 
         public override async Task Undo(BoardDocument document)
         {
-            foreach(KeyValuePair<Guid, bool> elValue in _oldElementValues)
+            foreach (KeyValuePair<Guid, bool> elValue in _oldElementValues)
             {
                 Guid id = elValue.Key;
                 bool visible = elValue.Value;
@@ -48,6 +44,6 @@ namespace Scrapbook.Editing.Operations.Element
             }
         }
 
-        public SetElementVisibilityOperation(bool visible, params Guid[] ids) : base(visible, Events.DocumentChangeEvent.ElementChanged, ids) {}
+        public SetElementVisibilityOperation(bool visible, params Guid[] ids) : base(visible, Events.DocumentChangeEvent.ElementChanged, ids) { }
     }
 }

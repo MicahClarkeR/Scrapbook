@@ -1,11 +1,5 @@
-﻿using Scrapbook.Core.Elements;
-using Scrapbook.Editing;
+﻿using Scrapbook.Editing;
 using Scrapbook.Helper;
-using System;
-using System.Collections.Generic;
-using System.Reflection.Metadata;
-using System.Text;
-using System.Windows.Input;
 
 namespace Scrapbook.UI.Board.Operations
 {
@@ -23,7 +17,7 @@ namespace Scrapbook.UI.Board.Operations
             if (!TypeHelper.ConfirmType(model, typeof(Q)))
                 return false;
 
-            return Execute(session, (Q) model);
+            return Execute(session, (Q)model);
         }
     }
 }

@@ -63,7 +63,7 @@ namespace Scrapbook.Editing.Operations.Assets
             if (AssetId == null)
                 return;
 
-            document.Assets.Trash((Guid) AssetId);
+            document.Assets.Trash((Guid)AssetId);
 
         }
 

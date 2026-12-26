@@ -2,11 +2,8 @@
 using Scrapbook.Core.Elements;
 using Scrapbook.Core.Elements.Data;
 using Scrapbook.Core.Utilities;
-using System;
-using System.Collections.Generic;
 using System.IO;
 using System.Text;
-using System.Xml;
 using System.Xml.Serialization;
 
 namespace Scrapbook.Persistence.Files
@@ -88,7 +85,7 @@ namespace Scrapbook.Persistence.Files
             using StringReader reader = new StringReader(xml);
 
             object rawData = serializer.Deserialize(reader);
-            ImageElementAssetData? data = (ImageElementAssetData) rawData ?? throw new Exception("Image Element Asset data returned as null.");
+            ImageElementAssetData? data = (ImageElementAssetData)rawData ?? throw new Exception("Image Element Asset data returned as null.");
             ImageElementData = data.ImageElementData;
             ImageAssetData = data.ImageAssetData;
         }

@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Scrapbook.Core.Geometry
+﻿namespace Scrapbook.Core.Geometry
 {
     public class OpacityValue
     {
@@ -21,7 +17,7 @@ namespace Scrapbook.Core.Geometry
 
         public OpacityValue(double opacity)
         {
-            Value = (float) opacity;
+            Value = (float)opacity;
         }
 
         private void Set(float value)

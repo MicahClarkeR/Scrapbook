@@ -1,10 +1,6 @@
 ﻿using Scrapbook.Core.Documents;
 using Scrapbook.Core.Elements;
-using Scrapbook.Core.Geometry;
 using Scrapbook.Editing.Operations.Interfaces;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Scrapbook.Editing.Operations.Element
 {
@@ -30,14 +26,14 @@ namespace Scrapbook.Editing.Operations.Element
 
         public override async Task Undo(BoardDocument document)
         {
-            foreach(Guid id in Ids)
+            foreach (Guid id in Ids)
             {
                 bool? ratio = GetValue(id);
 
                 if (ratio != null)
                 {
                     var element = document.Elements.Get<ImageElement>(id);
-                    element?.MaintainAspectRatio = (bool) ratio;
+                    element?.MaintainAspectRatio = (bool)ratio;
                 }
             }
         }

@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Numerics;
-using System.Text;
-using System.Windows;
+﻿using System.Numerics;
 
 namespace Scrapbook.UI.Handles.Events
 {
