@@ -11,7 +11,14 @@ namespace Scrapbook.UI.Properties.Controls.Values
 
     public abstract class PropertyControl : Control, ISelectionProperties
     {
-        public abstract void BuildProperties(IPropertyGrid grid, int row = 0);
+        
+        public void GetProperties(IPropertyGrid grid, int row = 0)
+        {
+
+            ConstructPropertyGrid(grid, row);
+        }
+
+        protected abstract void ConstructPropertyGrid(IPropertyGrid grid, int row = 0);
         public event EventHandler<PropertyControlValueChangeEventArgs>? PropertyChanged;
 
         protected void RaisePropertyChanged(PropertyControlValueChangeEventArgs e) => PropertyChanged?.Invoke(this, e);

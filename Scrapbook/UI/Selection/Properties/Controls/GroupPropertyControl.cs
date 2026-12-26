@@ -26,7 +26,7 @@ namespace Scrapbook.UI.Selection.Properties.Controls
 
         public int AddProperty(string label, IProperty value) => _values.AddOrUpdate(label, value);
 
-        public override void BuildProperties(IPropertyGrid grid, int row = 0)
+        protected override void ConstructPropertyGrid(IPropertyGrid grid, int row = 0)
         {
             List<IGridRow> rows = new List<IGridRow>();
             string[] keys = [.. _values.Value.Keys];
@@ -47,7 +47,7 @@ namespace Scrapbook.UI.Selection.Properties.Controls
 
                 if (created != null)
                 {
-                    created.BuildProperties(subGrid, row);
+                    created.GetProperties(subGrid, row);
                 }
             }
 

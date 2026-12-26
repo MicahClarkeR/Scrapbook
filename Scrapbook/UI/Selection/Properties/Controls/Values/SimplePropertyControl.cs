@@ -29,7 +29,7 @@ namespace Scrapbook.UI.Properties.Controls.Values
             Value = value;
         }
 
-        public override void BuildProperties(IPropertyGrid grid, int row = 0)
+        public override void ConstructPropertyGrid(IPropertyGrid grid, int row = 0)
         {
             Label label = new Label()
             {

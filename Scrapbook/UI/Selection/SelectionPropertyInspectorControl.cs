@@ -133,7 +133,7 @@ namespace Scrapbook.UI.Selection
 
                 var propertyControl = PropertyControlCreationService.GetControl(value, label);
 
-                propertyControl?.BuildProperties(_grid, row++);
+                propertyControl?.GetProperties(_grid, row++);
             }
         }
     }
