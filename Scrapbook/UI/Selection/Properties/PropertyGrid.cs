@@ -1,5 +1,6 @@
 ﻿using Scrapbook.Core.Configuration;
 using Scrapbook.UI.Controls;
+using Scrapbook.UI.Selection.Interfaces;
 using Scrapbook.UI.Selection.Properties.Events;
 using Scrapbook.UI.Selection.Properties.GridRows;
 using System;
@@ -104,20 +105,21 @@ namespace Scrapbook.UI.Selection.Properties
             OnRowAdded?.Invoke(this, new PropertyRowAddedEventArgs(RowIndex));
         }
 
-        public PropertySubGrid AddSubGrid(IGridRow[] gridRows)
+        public PropertySubGrid AddSubGrid(IGridRow[]? gridRows = null, int row = 0)
         {
             var splitter = GetSplitter();
             var column = GetSplitterColumn();
             PropertySubGrid propertyGrid = new PropertySubGrid(splitter, column);
             propertyGrid.Initalise();
 
-            foreach (IGridRow gridRow in gridRows)
+            foreach (IGridRow gridRow in gridRows ?? [])
             {
                 propertyGrid.AddRow(gridRow);
             }
 
             var gridBorder = propertyGrid.Border;
-            Grid.Children.Add(gridBorder);
+
+            Grid.Children.Insert(row, gridBorder);
 
             var newRow = new RowDefinition();
 

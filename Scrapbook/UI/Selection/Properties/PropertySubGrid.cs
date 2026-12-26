@@ -1,5 +1,5 @@
-﻿using Scrapbook.UI.Selection.Properties.Events;
 ﻿using Scrapbook.UI.Selection.Interfaces;
+using Scrapbook.UI.Selection.Properties.Events;
 using Scrapbook.UI.Selection.Properties.GridRows;
 using System;
 using System.Collections.Generic;
@@ -74,14 +74,14 @@ namespace Scrapbook.UI.Selection.Properties
                 AddRow(labelledElementRow.Label, labelledElementRow.Element);
         }
 
-        public PropertySubGrid AddSubGrid(IGridRow[] gridRows)
+        public PropertySubGrid AddSubGrid(IGridRow[]? gridRows = null, int row = 0)
         {
             PropertySubGrid propertyGrid = new PropertySubGrid(_splitter, _splitterColumn);
             propertyGrid.Initalise();
 
-            foreach (IGridRow row in gridRows)
+            foreach (IGridRow gridRow in gridRows ?? [])
             {
-                propertyGrid.AddRow(row);
+                propertyGrid.AddRow(gridRow);
             }
 
             AddRow(propertyGrid.Border);
