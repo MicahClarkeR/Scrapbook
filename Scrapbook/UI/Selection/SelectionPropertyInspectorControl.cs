@@ -1,6 +1,7 @@
 ﻿using Scrapbook.Core.Documents;
 using Scrapbook.Core.Elements;
 using Scrapbook.Core.Properties;
+using Scrapbook.Core.Properties.Interfaces;
 using Scrapbook.Core.Properties.Values;
 using Scrapbook.Editing;
 using Scrapbook.Editing.Selection;

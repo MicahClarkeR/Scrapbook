@@ -1,4 +1,5 @@
-﻿using Scrapbook.Core.Properties.Values;
+﻿using Scrapbook.Core.Properties.Interfaces;
+using Scrapbook.Core.Properties.Values;
 using System;
 using System.Collections;
 using System.Collections.Generic;

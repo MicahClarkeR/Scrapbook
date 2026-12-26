@@ -1,4 +1,4 @@
-﻿using Scrapbook.UI.Selection.Properties;
+﻿using Scrapbook.UI.Selection.Interfaces;
 
 namespace Scrapbook.UI.Selection.Properties.Controls.Interfaces
 {

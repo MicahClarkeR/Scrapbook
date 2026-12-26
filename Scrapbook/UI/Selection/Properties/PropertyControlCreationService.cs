@@ -1,5 +1,5 @@
-﻿using Scrapbook.Core.Properties;
-using Scrapbook.Core.Properties.Interaction;
+﻿using Scrapbook.Core.Properties.Interaction;
+using Scrapbook.Core.Properties.Interfaces;
 using Scrapbook.Core.Properties.Values;
 using Scrapbook.UI.Properties.Controls;
 using Scrapbook.UI.Properties.Controls.Values;

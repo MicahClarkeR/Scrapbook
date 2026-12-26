@@ -1,4 +1,5 @@
-﻿using Scrapbook.UI.Properties;
+﻿using Scrapbook.Core.Properties.Interfaces;
+using Scrapbook.UI.Properties;
 using Scrapbook.UI.Selection.Events;
 using System;
 using System.Collections.Generic;

@@ -1,6 +1,7 @@
 ﻿using Scrapbook.Core.Properties.Interaction;
 using Scrapbook.Core.Properties.Values;
 using Scrapbook.UI.Selection.Events;
+using Scrapbook.UI.Selection.Interfaces;
 using Scrapbook.UI.Selection.Properties.Controls.Interaction.Args;
 using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using System;

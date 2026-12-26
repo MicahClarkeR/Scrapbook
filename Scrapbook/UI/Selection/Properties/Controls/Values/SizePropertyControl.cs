@@ -1,6 +1,6 @@
 ﻿using Scrapbook.Core.Properties.Values;
 using Scrapbook.UI.Controls;
-using Scrapbook.UI.Selection.Properties;
+using Scrapbook.UI.Selection.Interfaces;
 using Scrapbook.UI.Selection.Properties.Controls.Interfaces;
 using Scrapbook.UI.Selection.Properties.GridRows;
 using Scrapbook.UI.Utilities;

@@ -12,16 +12,6 @@ using System.Windows.Media;
 
 namespace Scrapbook.UI.Selection.Properties
 {
-    public interface IPropertyGrid
-    {
-        public event EventHandler<PropertyRowAddedEventArgs>? OnRowAdded;
-        public void Initalise();
-        public void AddRow(UIElement content);
-        public void AddRow(string label, UIElement element);
-        public void AddRow(Label label, UIElement element);
-        public PropertySubGrid AddSubGrid(IGridRow[] gridRows);
-        public void Clear();
-    }
 
     public abstract class PropertyGrid : IPropertyGrid
     {

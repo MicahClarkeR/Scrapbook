@@ -1,4 +1,5 @@
 ﻿using Scrapbook.UI.Selection.Properties.Events;
+﻿using Scrapbook.UI.Selection.Interfaces;
 using Scrapbook.UI.Selection.Properties.GridRows;
 using System;
 using System.Collections.Generic;
